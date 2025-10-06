@@ -1,2 +1,3 @@
-print("hi i am rathika");
-print("hi am Anitha");
+print("hi i am rathika")
+print("hi i am Anitha")
+print("naan radhika dhan")
